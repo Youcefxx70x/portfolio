@@ -1,12 +1,14 @@
-import project1 from "../assets/projects/project-1.webp";
+import project1 from "../assets/my_assets/project-1.webp";
 
-import afiyid from "../assets/my_assets/afiyid.webp";
+import afiyid from "../assets/my_assets/afiyid_website.png";
 import bookmarks from "../assets/my_assets/bookmarks.webp";
+import cometMe from "../assets/my_assets/comet-me.jpeg";
 import ct from "../assets/my_assets/CTS.webp";
 import game from "../assets/my_assets/game.webp";
 import extension from "../assets/my_assets/LT.webp";
-import matchy from "../assets/my_assets/matchy.webp";
+import matchy from "../assets/my_assets/matchy.jpeg";
 import mines from "../assets/my_assets/mines.webp";
+import numidia from "../assets/my_assets/numidia.png";
 import R_FB from "../assets/my_assets/R_FB.webp";
 
 const freelanceStack = [
@@ -152,6 +154,29 @@ const PORTFOLIO_DATA = {
           "NativeWind",
           "Drizzle",
           "Supabase",
+        ],
+      },
+      {
+        title: "Comet-Me Technical Support App",
+        link: "https://play.google.com/store/apps/details?id=com.bees.cometme&hl=ar",
+        image: cometMe,
+        description:
+          "A React Native and Expo mobile app built for a Palestinian non-profit organization to assist communities facing settler violence. Designed for rapid use under pressure, it offers instant QR onboarding, multimedia incident reporting (text, voice, photo/video), and real-time case tracking in an Arabic-first interface.",
+        technologies: ["TypeScript", "React Native", "Expo", "NativeWind"],
+      },
+      {
+        title: "Numidia",
+        link: "https://www.numidiapharmafood.com/",
+        image: numidia,
+        description:
+          "Built and deployed a trilingual (EN/FR/AR) B2B corporate platform and equipment catalog for an Algerian pharmaceutical, dietary supplement, and cosmetics partner, featuring RTL/LTR localization, a blog, and lead-capture contact workflows.",
+        technologies: [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS",
+          "PostgreSQL",
+          "UploadThing",
+          "Drizzle",
         ],
       },
       {
@@ -344,6 +369,29 @@ const PORTFOLIO_DATA = {
         ],
       },
       {
+        title: "Application d'assistance technique Comet-Me",
+        link: "https://play.google.com/store/apps/details?id=com.bees.cometme&hl=ar",
+        image: cometMe,
+        description:
+          "Application mobile React Native et Expo conçue pour une organisation palestinienne à but non lucratif afin d'aider les communautés confrontées aux violences des colons. Pensée pour une utilisation rapide sous pression, elle propose une inscription instantanée par QR code, le signalement multimédia d'incidents (texte, audio, photo/vidéo) et le suivi des dossiers en temps réel dans une interface privilégiant l'arabe.",
+        technologies: ["TypeScript", "React Native", "Expo", "NativeWind"],
+      },
+      {
+        title: "Numidia",
+        link: "https://www.numidiapharmafood.com/",
+        image: numidia,
+        description:
+          "Conception et déploiement d'une plateforme B2B trilingue (EN/FR/AR) et d'un catalogue d'équipements pour un partenaire algérien des secteurs pharmaceutique, des compléments alimentaires et des cosmétiques, avec localisation RTL/LTR, blog et formulaires de contact pour la génération de prospects.",
+        technologies: [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS",
+          "PostgreSQL",
+          "UploadThing",
+          "Drizzle",
+        ],
+      },
+      {
         title: "Plateforme de transmission sanguine et système de gestion",
         image: ct,
         description:
@@ -530,6 +578,29 @@ const PORTFOLIO_DATA = {
           "NativeWind",
           "Drizzle",
           "Supabase",
+        ],
+      },
+      {
+        title: "تطبيق الدعم الفني Comet-Me",
+        link: "https://play.google.com/store/apps/details?id=com.bees.cometme&hl=ar",
+        image: cometMe,
+        description:
+          "تطبيق جوّال مبني باستخدام React Native وExpo لصالح منظمة فلسطينية غير ربحية لمساعدة المجتمعات التي تواجه عنف المستوطنين. صُمم للاستخدام السريع في الظروف الضاغطة، ويوفر التسجيل الفوري عبر رمز QR، والإبلاغ عن الحوادث بوسائط متعددة (نصوص وصوت وصور وفيديو)، ومتابعة الحالات في الوقت الفعلي ضمن واجهة عربية أولاً.",
+        technologies: ["TypeScript", "React Native", "Expo", "NativeWind"],
+      },
+      {
+        title: "Numidia",
+        link: "https://www.numidiapharmafood.com/",
+        image: numidia,
+        description:
+          "تم إنشاء ونشر منصة أعمال بين الشركات متعددة اللغات (الإنجليزية والفرنسية والعربية) مع كتالوج للمعدات لشريك جزائري في مجالات الأدوية والمكملات الغذائية ومستحضرات التجميل، وتتضمن دعم اتجاهي RTL/LTR ومدونة ونماذج للتواصل وجمع العملاء المحتملين.",
+        technologies: [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS",
+          "PostgreSQL",
+          "UploadThing",
+          "Drizzle",
         ],
       },
       {

@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import PropTypes from "prop-types";
-import profile2 from "../assets/p2.webp";
+import profile2 from "../assets/my_assets/me.webp";
 import { getContent } from "../data/portfolioData";
 import LocalTime from "./LocalTime";
 
