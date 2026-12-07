@@ -3,7 +3,7 @@ import PropTypes from "prop-types";
 import { BiLogoPostgresql } from "react-icons/bi";
 import { DiRedis } from "react-icons/di";
 import { RiNextjsFill, RiReactjsLine, RiSupabaseFill } from "react-icons/ri";
-import { SiDjango, SiExpo, SiExpress } from "react-icons/si";
+import { SiDjango, SiExpo } from "react-icons/si";
 import { getContent } from "../data/portfolioData";
 
 const floatVariant = (duration) => ({
@@ -18,7 +18,6 @@ const floatVariant = (duration) => ({
 const TECH_ICONS = [
   { icon: RiReactjsLine, label: "React", color: "text-cyan-700", duration: 3 },
   { icon: RiNextjsFill, label: "Next.js", color: "", duration: 3 },
-  { icon: SiExpress, label: "Express.js", color: "", duration: 4 },
   { icon: SiExpo, label: "Expo", color: "text-stone-300", duration: 5 },
   { icon: DiRedis, label: "Redis", color: "text-red-600", duration: 2 },
   { icon: SiDjango, label: "Django", color: "text-green-900", duration: 6 },
